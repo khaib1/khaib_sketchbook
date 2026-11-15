@@ -104,6 +104,13 @@ body:has(#menu-toggle:checked) .menu-screen {
     width: 100%;
 
 }
+
+
+.logo a {
+    text-decoration: none;
+    color: #111;
+}
+
 header {
     position: absolute;
     top: 0;
@@ -217,5 +224,11 @@ section article p {
         padding-left: 20px;
         padding-right: 20px;
         width: 75%;
+    }
+
+    .wireframe {
+        padding-bottom: 30px;
+        padding-top: 15px;
+        width: 100%;
     }
 }

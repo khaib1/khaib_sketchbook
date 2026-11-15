@@ -110,6 +110,10 @@ body:has(#menu-toggle:checked) .menu-screen {
     text-align: center;
 }
 
+.logo a {
+    text-decoration: none;
+    color: #111;
+}
 
 /* Header */
 header {

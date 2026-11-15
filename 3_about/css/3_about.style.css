@@ -95,6 +95,12 @@ body:has(#menu-toggle:checked) .menu-screen {
     color: #111;
 }
 
+
+.logo a {
+    text-decoration: none;
+    color: #111;
+}
+
 header {
     position: absolute;
     top: 0;
